@@ -10,7 +10,7 @@ Ici vous pourrez trouver une liste des projets LLM que j'ai réalisé récemment
     4. [Système LLM hébergé en local](#local)
 2. [Systèmes LLM avec module RAG](#rag)
     1. [RAG avec informations statiques (fixes)](#rag-static)
-3. [Systèmes LLM avec applications pratiques directes](#praticals)
+3. [Systèmes LLM avec applications pratiques directes](#my-practical)
     1. [Assistant SQL](#sql)
 
 ***
@@ -29,7 +29,7 @@ Ces systèmes permettent de mettre en lumière des fonctionnalités ou situation
 
 ***
 
-### Systèmes LLM avec module RAG <a name="elementaries"></a>
+### Systèmes LLM avec module RAG <a name="rag"></a>
 Ces systèmes permettent de répondre à des questions techniques sans risques d'hallucinations. Ils sont basés sur un module RAG et un prompt engineering adapté.
 
 - un système utilisant des informations statiques <a name="rag-static"></a>
@@ -38,7 +38,7 @@ Ces systèmes permettent de répondre à des questions techniques sans risques d
 
 ***
 
-### Systèmes LLM avec applications pratiques directes <a name="practicals"></a>
+### Systèmes LLM avec applications pratiques directes <a name="my-practical"></a>
 - un assistant SQL qui génère les requêtes SQL de création, insert de valeurs et recherche de valeurs. 
 Le dialecte SQL (MySQL, PostgreSQL, MongoDB, SQLite, ...) peut être modifié en moins d'une ligne de code. <a name="sql"></a>
 ![assistant sql!](https://github.com/skuld71/Portfolio_LLM/blob/main/images/assistant%20sql.png)
