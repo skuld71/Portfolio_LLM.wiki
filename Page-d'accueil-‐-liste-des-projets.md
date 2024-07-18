@@ -1,4 +1,4 @@
-# Bienvenue sur le wiki Portfolio_LLM!
+# Bienvenue sur le wiki Portfolio_LLM de Damien Follet!
 
 Ici vous pourrez trouver une liste des projets LLM que j'ai réalisé :
 
