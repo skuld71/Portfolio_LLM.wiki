@@ -22,7 +22,7 @@ A venir: Sécurité des systèmes LLM, et Evaluation et monitoring des systèmes
 3. [**Systèmes LLM complets avec applications pratiques directes**](#my-practical)
     1. [PF synthèse de texte sans limite de taille](#unboundedsummary)
     2. [PF assistant SQL](#sql)
-    3. [PF chatbot expert générique](#chatbot)
+    3. [PoC chatbot expert générique](#chatbot)
     4. [PoC assistant autonome de prise de rendez-vous dans les calendriers Teams et Google](#calendar)
     5. [PoC assistant autonome de rédaction et envoi de mails](#mail)
     6. [PF interface vocale immédiate avec n'importe quel système LLM textuel, en français/anglais](#vocal)
@@ -121,7 +121,7 @@ Compatible avec tous les principaux dialectes SQL (MySQL, PostgreSQL, MongoDB, S
 ![assistant sql!](https://github.com/skuld71/Portfolio_LLM/blob/main/images/assistant%20sql.png)
 
 
-- prototype fonctionnel : chatbot expert générique qui répond à des questions pointues en se basant sur les informations extraites automatiquement d'un wiki, d'un pdf ou d'une base de données.<a name="chatbot"></a>
+- PoC : chatbot expert générique qui répond à des questions pointues en se basant sur les informations extraites automatiquement d'un wiki, d'un pdf ou d'une base de données.<a name="chatbot"></a>
 
 Compatible avec tout domaine dont l'expertise peut être exprimée textuellement.
 ![chatbot expert!](https://github.com/skuld71/Portfolio_LLM/blob/main/images/rag/rag.png)
