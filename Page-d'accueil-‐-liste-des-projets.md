@@ -2,7 +2,7 @@
 
 Ici vous pourrez trouver une liste des projets LLM que j'ai réalisé récemment.
 
-Les 12 prototypes fonctionnels sont notés **PF**, les 4 Proof-of-Concept sont notés **PoC**.
+Les 11 prototypes fonctionnels sont notés **PF**, les 5 Proof-of-Concept sont notés **PoC**.
 
 A venir: Sécurité des systèmes LLM, et Evaluation et monitoring des systèmes LLM.
 
